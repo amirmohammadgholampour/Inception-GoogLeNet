@@ -4,6 +4,7 @@
 
 ## About architecture
 - Inception(GoogLeNet) is the winner of the ‘ImageNet Large Scale Visual Recognition Competition’ (ILSVRC)-2014, while showing significant improvement over ZFNet (2013 winner), and AlexNet(2012 winner) and has relatively lower error rate compared to another sate-of-the-art model VGGNet(1st runner up of 2014 competition).
+
 ![Inception error rate](assets/error.png)
 - In the paper, ‘Going deeper with convolutions’, the authors of the GoogLeNet architecture, explained their Inception v1(GoogLeNet) model in details.
 
